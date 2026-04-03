@@ -1,0 +1,36 @@
+@import url("components/button.css");
+@import url("components/banner.css");
+
+
+
+body {
+  font-family: Arial, serif;
+  margin: 0px;
+  text-align: center;
+}
+
+
+/* Chaque chaussure */
+.card {
+  width: 300px; 
+}
+
+/* Images des chaussures */
+.photo {
+  width: 220px;     
+  height: 300px;   
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;  
+}
+
+/* Texte */
+h2 {
+  font-size: 16px;
+  margin: 10px 0 5px;
+}
+
+p {
+  font-size: 14px;
+}
